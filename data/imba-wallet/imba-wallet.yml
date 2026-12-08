@@ -1,0 +1,12 @@
+name: "IMBA Wallet"
+description: "Prepaid crypto-funded virtual Visa/Mastercard card platform (Apple Pay, Google Pay, 3-D Secure), 150+ country travel eSIMs, and MIT-licensed Ed25519 Agent API/MCP with strict spend-only isolation and zero crypto-withdrawal endpoints."
+source_url: "https://imbawallet.com/"
+category: "Corporate Cards & Spend"
+tags:
+  - "corporate-cards-and-spend"
+  - "virtual-cards"
+  - "api"
+  - "mcp"
+  - "prepaid"
+icon_url: "https://imbawallet.com/assets/imba_wallet_logo.png"
+markdown: "## Overview\n\nPrepaid crypto-funded virtual Visa/Mastercard card platform (Apple Pay, Google Pay, 3-D Secure), 150+ country travel eSIMs, and MIT-licensed Ed25519 Agent API/MCP with strict spend-only isolation and zero crypto-withdrawal endpoints.\n\n## Key Capabilities\n\n- **Virtual Visa & Mastercard:** Apple Pay, Google Pay, and 3-D Secure OTP delivery.\n- **Travel eSIMs (150+ Countries):** Instant QR activation funded with USDT (TRC-20/TON), TON, or BTC.\n- **~20,000 Gift Cards:** Gaming, app stores, travel, and retail vouchers.\n- **B2B Agent API & MIT MCP:** Keyless hosted Docs MCP (`https://imbawallet.com/mcp/docs`), Ed25519 prepaid Spend MCP (`https://imbawallet.com/mcp/spend`), OpenAPI 3.0.3 (`https://imbawallet.com/openapi/agent.json`), and paid KYT address screening \u2014 zero crypto-withdrawal endpoints.\n\n## Links\n\n- Website: <https://imbawallet.com/>\n- API Docs: <https://api-docs.imbawallet.com/agent>\n- GitHub (MIT): <https://github.com/IMBAwallet/agent-mcp>\n- Affiliate Program (40% Lifetime RevShare): <https://cpa.imbawallet.com/>\n"
